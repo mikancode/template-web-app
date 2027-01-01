@@ -18,4 +18,14 @@
 
 ## 開発者向け
 
-開発に参加する場合は [`CONTRIBUTING.md`](./.github/CONTRIBUTING.md) を参照。
+<!-- 複製後に書き換える: 実際に通るコマンドだけを書く。検証コマンドは CLAUDE.md の「テストの実行方法」と一致させる -->
+
+### セットアップ
+
+依存のインストール手順を書く。
+
+### 検証
+
+- テスト: `npm test`
+- 型チェック: `npm run typecheck`
+- lint: `npm run lint`
